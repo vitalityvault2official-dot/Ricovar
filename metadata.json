@@ -1,0 +1,6 @@
+{
+  "name": "VaultScan",
+  "description": "Offline photo and video recovery scanner for hidden, trashed, and cached media.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
